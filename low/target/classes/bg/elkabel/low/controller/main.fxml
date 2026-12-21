@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import de.jensd.fx.glyphs.fontawesome.FontAwesomeIconView?>
+<?import java.lang.String?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.text.Font?>
+
+<StackPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="bg.elkabel.low.controller.MainController">
+   <children>
+      <AnchorPane fx:id="main_form" prefHeight="400.0" prefWidth="600.0">
+         <children>
+            <AnchorPane prefHeight="404.0" prefWidth="300.0" styleClass="left-form" stylesheets="@../style/login.fx.css" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="300.0" AnchorPane.topAnchor="0.0">
+               <children>
+                  <FontAwesomeIconView fill="WHITE" glyphName="USERS" layoutX="99.0" layoutY="186.0" size="8em" />
+                  <Label alignment="CENTER" contentDisplay="CENTER" layoutX="88.0" layoutY="213.0" prefHeight="28.0" prefWidth="125.0" text="ELKABEL" textFill="WHITE">
+                     <font>
+                        <Font name="Tahoma Bold" size="22.0" />
+                     </font>
+                  </Label>
+               </children>
+            </AnchorPane>
+            <AnchorPane layoutX="310.0" layoutY="4.0" prefHeight="400.0" prefWidth="300.0" styleClass="right-form" stylesheets="@../style/login.fx.css" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="300.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+               <children>
+                  <Label layoutX="115.0" layoutY="71.0" text="LOGIN">
+                     <font>
+                        <Font name="System Bold" size="18.0" />
+                     </font>
+                  </Label>
+                  <TextField fx:id="username" layoutX="33.0" layoutY="121.0" prefHeight="30.0" prefWidth="220.0" promptText="Username" styleClass="textfield" />
+                  <PasswordField fx:id="password" layoutX="33.0" layoutY="170.0" prefHeight="30.0" prefWidth="220.0" promptText="Password" styleClass="textfield" />
+                  <Button fx:id="loginBtn" layoutX="33.0" layoutY="247.0" mnemonicParsing="false" prefHeight="40.0" prefWidth="220.0" styleClass="login-btn" stylesheets="@../style/login.fx.css" text="Login" />
+                  <Button fx:id="close" layoutX="262.0" layoutY="1.0" mnemonicParsing="false" onAction="#close" stylesheets="@../style/login.fx.css" AnchorPane.rightAnchor="1.0" AnchorPane.topAnchor="1.0">
+                     <graphic>
+                        <FontAwesomeIconView glyphName="CLOSE" size="18" styleClass="colse" />
+                     </graphic>
+                     <styleClass>
+                        <String fx:value="colse" />
+                        <String fx:value="close" />
+                     </styleClass>
+                  </Button>
+               </children>
+            </AnchorPane>
+         </children>
+      </AnchorPane>
+   </children>
+</StackPane>

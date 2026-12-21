@@ -1,0 +1,13 @@
+{"properties": [
+
+  {
+    "name": "pages.home.package",
+    "type": "java.lang.String",
+    "description": "Package containing page classes"
+  },
+  {
+    "name": "project.name",
+    "type": "java.lang.String",
+    "description": "The application name"
+  }
+]}
