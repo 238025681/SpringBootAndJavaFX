@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-LowApplication<bg.elkabel-low>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "bg.elkabel.low.LowApplication",
+            "projectName": "bg.elkabel-low",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
